@@ -3,7 +3,7 @@
 
 int main (void) {
 
-    printf("Hello World\n"); 
+    printf("Olá mundo\n"); 
     
     return 0; 
 } 
